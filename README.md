@@ -1,6 +1,7 @@
 # 👋 Welcome to My GitHub Page — Vini Bobato
 
 Hi there! I'm **Vinicius (Vini) Bobato**, a Ph.D. student in Computer Engineering at Texas A&M University with a deep interest in **cybersecurity**, **machine learning**, **networking**, and **AI applications in critical systems**.
+Read more about me [here](https://vmbobato.github.io).
 
 ---
 
