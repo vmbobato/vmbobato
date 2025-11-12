@@ -9,7 +9,7 @@ Read more about me [here](https://vmbobato.github.io).
 
 - 🧠 **AI & ML** — I work on image segmentation, land cover classification, and anomaly detection using models like SegFormer, DeepLabV3+, and Random Forests.
 - 🔒 **Cybersecurity Research** — From intrusion detection systems (IDS) using the IoT-23 dataset to building intelligent firewalls, I explore how machine learning can enhance network security.
-- 🌐 **Networking & Simulation** — I run simulated DoS attacks, analyze traffic with Wireshark, and emulate networks using CORE for security testing and research.
+- 🌐 **Networking & Simulation** — I run simulated cyber attacks, analyze traffic with Wireshark, and emulate networks using CORE for security testing and research.
 - 🤖 **Automation & IoT** — I’ve built real-time aquarium monitoring systems with Raspberry Pi and explored secure communications in embedded devices.
 
 ---
@@ -28,5 +28,3 @@ Read more about me [here](https://vmbobato.github.io).
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/vmbobato)
 - 📧 Email: vmbobato [at] tamu.edu
-
-Thanks for visiting! Check out the repos below to see my projects in action 👇
