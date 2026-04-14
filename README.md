@@ -28,3 +28,5 @@ Read more about me [here](https://vmbobato.github.io).
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/vmbobato)
 - 📧 Email: vmbobato [at] tamu.edu
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=vmbobato&show_icons=true)
