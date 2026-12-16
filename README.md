@@ -7,7 +7,7 @@
 
 *Engineering intelligent systems for real-world problems.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/vmbobato)
 ![Location](https://img.shields.io/badge/Location-Houston%2C%20TX-333333?style=flat-square)
 
 </div>
